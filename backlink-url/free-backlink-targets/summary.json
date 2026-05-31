@@ -1,0 +1,61 @@
+{
+  "generated_at": "2026-05-31T05:08:25.965Z",
+  "source_registry": "resources/targets.canonical.yaml",
+  "definition": "Only targets with pricing exactly equal to free. Freemium, paid, and unknown are excluded.",
+  "total_free": 146,
+  "actionable_free": 33,
+  "needs_review_free": 61,
+  "skipped_free": 52,
+  "by_mode": {
+    "auto_safe": 1,
+    "assisted": 31,
+    "needs_scout": 1,
+    "needs_review": 58,
+    "manual_strategic": 3,
+    "skip": 52
+  },
+  "by_priority": {
+    "P0": 1,
+    "P1": 3,
+    "P1-captcha": 6,
+    "P1-login": 22,
+    "P2-scout": 1,
+    "P3-review": 58,
+    "P3-strategic": 3,
+    "P4-skip": 52
+  },
+  "by_bucket": {
+    "auto_safe_free": 1,
+    "assisted_free_review_form": 3,
+    "manual_captcha_free": 6,
+    "manual_login_free": 22,
+    "needs_scout_free": 1,
+    "needs_review_free": 58,
+    "manual_strategic_free": 3,
+    "skip_free_payment_signal": 48,
+    "skip_free_payment_signal; classification_mismatch:skip->assisted": 1,
+    "skip_free_scout_failed_dns": 3
+  },
+  "by_risk": {
+    "unknown": 140,
+    "medium": 6
+  },
+  "by_auth": {
+    "none": 70,
+    "unknown": 7,
+    "oauth": 33,
+    "required": 36
+  },
+  "by_captcha": {
+    "none": 97,
+    "unknown": 7,
+    "required": 42
+  },
+  "files": {
+    "all_csv": "backlink-url/free-backlink-targets/all-free-backlink-targets.csv",
+    "actionable_csv": "backlink-url/free-backlink-targets/actionable-free-backlink-targets.csv",
+    "needs_review_csv": "backlink-url/free-backlink-targets/needs-review-free-backlink-targets.csv",
+    "skipped_csv": "backlink-url/free-backlink-targets/skipped-free-backlink-targets.csv",
+    "all_json": "backlink-url/free-backlink-targets/all-free-backlink-targets.json"
+  }
+}
